@@ -7,7 +7,7 @@
 
 - 📫 How to reach me **annguyen201x@gmail.com**
 
-- ⚡ Fun fact **Kinda funny!!!**
+- ⚡ Fun fact **IDK!!!**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
